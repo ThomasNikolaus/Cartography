@@ -5,11 +5,10 @@ Each WebP is at most 400 pixels wide, suitable for the small illustrations
 beside the Exploration Chart PDF links (including high-density screens).
 Use the catalogue links in manifest.json to obtain larger source images.
 
-The four illustrations already used by the Cartography website are:
-01 = There is no infinite Künneth (yet)
+The illustrations currently used by the Cartography website are:
 11 = Group completion commutes with infinite products
-40 = The immersion conjecture
-55 = The Segal Conjecture
+40 = On OpenAI’s proof of the Hilbert–Smith conjecture
+55 = The generalized Segal conjecture and the coalgebraic Frobenius
 
 Sources, catalogue numbers, dimensions and compression details are recorded
 in manifest.json. The two cover scans, diagrams and the duplicate scan of
